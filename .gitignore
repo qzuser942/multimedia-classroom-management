@@ -1,0 +1,42 @@
+# =============================================================
+# 多媒体教室管理系统 (MCMS) - .gitignore
+# =============================================================
+
+# ----- Java / Maven (Backend) -----
+target/
+*.class
+*.jar
+*.war
+*.log
+logs/
+
+# ----- Node.js (Frontend) -----
+node_modules/
+frontend/node_modules/
+frontend/package-lock.json
+
+# ----- Backend Uploads -----
+backend/uploads/
+backend/upload/
+
+# ----- IDE & Editor -----
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ----- OS Files -----
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ----- Environment Variables -----
+.env
+.env.local
+.env.*.local
